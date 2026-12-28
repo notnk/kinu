@@ -1,0 +1,36 @@
+# Keep all runtime state outside this repository. Track only these source files.
+/*
+!/.gitignore
+!/README.md
+!/app.tsx
+!/style.css
+!/pom.xml
+!/package.json
+!/package-lock.json
+!/build.cmd
+!/launch.ps1
+!/phone.ps1
+!/pair.cjs
+!/Start Kinu.cmd
+!/Stop Kinu.cmd
+!/Connect iPhone.cmd
+!/Disconnect iPhone.cmd
+!/public/
+/public/*
+!/public/index.html
+!/public/rack.svg
+!/phone/
+/phone/*
+!/phone/main.go
+!/phone/main_test.go
+!/phone/go.mod
+!/phone/go.sum
+!/src/
+*.log
+*.key
+*.env
+*.jpg
+*.png
+*.heic
+*.pem
+*.bak

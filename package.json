@@ -1,0 +1,24 @@
+{
+  "name": "kinu",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "tailwindcss -i style.css --content ./app.tsx -o base.css && esbuild app.tsx --bundle --minify --loader:.woff2=file --loader:.woff=file --outdir=public"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "dependencies": {
+    "@fontsource/cormorant-garamond": "^6.0.1",
+    "@fontsource/inter": "^6.0.1",
+    "esbuild": "^0.28.2",
+    "heic2any": "^0.0.4",
+    "lucide-react": "^1.96.0",
+    "motion": "^15.0.3",
+    "qrcode": "^1.5.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^3.4.19"
+  },
+  "private": true
+}
