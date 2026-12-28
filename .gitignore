@@ -34,3 +34,14 @@
 *.heic
 *.pem
 *.bak
+
+!/cloud/
+/cloud/node_modules/
+/cloud/.vercel/
+/cloud/.env*
+/cloud/base.css
+/cloud/public/*
+!/cloud/public/*.txt
+!/cloud/public/recognize.mjs
+!/cloud/public/index.html
+!/cloud/public/rack.svg

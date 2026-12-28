@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind utilities;
+body{background:#faf9f6;color:#22251f;font:14px Inter,sans-serif}
+header{border-bottom:1px solid #deded6}
+header>div,main{width:min(90%,1100px);margin:auto}
+header>div{height:76px}
+button,a,.replace,.drop{display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:.2s;cursor:pointer;min-height:42px}
+button:hover,a:hover,.replace:hover{color:#778264}
+svg{width:18px}
+.logo,h1,h2{font:600 clamp(44px,6vw,72px)/1 'Cormorant Garamond',Georgia,serif;letter-spacing:-.04em}
+.logo{font-size:32px;letter-spacing:.18em}
+main{padding-top:42px}
+h1{margin:16px 0}
+h2{font-size:clamp(36px,4vw,52px);margin:24px 0 12px}
+.solid{background:#48563e;color:white;padding:15px 23px;border-radius:6px}
+.solid:hover{background:#637456;color:white}
+:disabled{opacity:.55;cursor:default}
+.hero{display:grid;grid-template-columns:1fr 1fr;background:#e9e9de;border-radius:10px;overflow:hidden;align-items:center}
+.hero div{padding:10%}
+.hero img{align-self:end;width:100%}
+small{font-size:10px;letter-spacing:.17em;color:#596149}
+p{color:#606458;line-height:1.7;margin:10px 0 24px;max-width:370px}
+progress{height:5px;width:110px;accent-color:#606d4d}
+span,footer{font:13px Inter;color:#74786e;letter-spacing:normal}
+footer{display:flex;gap:8px;align-items:center;margin:48px 0 24px;padding-top:18px;border-top:1px solid #deded6}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:18px 12px}
+label{display:block;min-width:0;font-size:13px}
+input,select,.search{margin-top:7px;border:1px solid #d9d9cf;background:white;padding:12px;width:100%;border-radius:5px;accent-color:#556444}
+.search{display:flex;align-items:center;gap:10px;margin:0;flex:1;min-width:0}
+.search input{border:none;padding:0;margin:0;min-width:0}
+.drop,.photo,.card img{aspect-ratio:4/5;background:#efeee8;width:100%;object-fit:contain;border-radius:6px;margin-bottom:10px}
+.drop{border:1px dashed #959a86;flex-direction:column}
+.drop svg{width:42px;height:42px}
+.replace,.drop:focus-within,a{text-decoration:underline;margin-right:15px}
+nav{display:flex;gap:24px;overflow:auto;border-bottom:1px solid #deded6;margin:14px 0 30px}
+.active{border-bottom:2px solid #49593c}
+.card{display:block;text-align:left;overflow-wrap:anywhere}
+.card span{display:block;margin-top:6px}
+.login{max-width:350px;margin:12vh auto}
+[role=alert]{color:#963921}
+@media(max-width:700px){.hero{grid-template-columns:1fr}.hero div{padding:30px 22px}.hero img{width:85%;margin:auto;max-height:210px}main{padding-top:18px}.solid{padding:13px 15px}.drop{aspect-ratio:1.7}input,select{font-size:16px;padding:10px}.logo{font-size:26px}header>div{height:62px}}

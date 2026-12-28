@@ -38,3 +38,11 @@ The phone listener exists only inside Tailscale. HTTP travels inside its encrypt
 ## Windows launchers
 
 The included Windows shortcuts target a preconfigured local layout. For other machines use the instructions above. The shortcuts expect a private work directory two levels above the repo with access and dbkey files, PostgreSQL binaries in pg, a configured cluster in data on port 55438, Java and Maven directories as specified in build.cmd and the compiled kinu-phone.exe. Do not put that directory in Git.
+
+## Hosted edition
+
+The [cloud folder](cloud/) contains the hosted app with browser-based photo recognition, Office, Traditional and Casual outfit galleries, trip planning, packing checklists and wardrobe gap estimates. The desktop app and hosted edition have separate storage.
+
+Run Node 22 or later. From cloud/ run `npm ci` and `npm run build`. The build downloads and verifies the public model. No wardrobe data is needed. For Vercel, set the project root to cloud/ and output directory to public. Connect a private Vercel Blob store and set KINU_MASTER to a random 32-byte hex string in production secrets. Keep this value backed up privately. Replacing it without migrating encrypted files makes them unreadable.
+
+For your own instance, derive the sign-in key locally from the same KINU_MASTER using `node owner-key.mjs` in a private terminal. Keep both secrets out of Git, build logs and browser bundles. The sign-in key grants full access. Never use production secrets on untrusted preview builds.

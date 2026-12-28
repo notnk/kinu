@@ -1,0 +1,4 @@
+On-device recognition
+Model distributed unchanged from https://huggingface.co/louisJLN/yolo8-fashionpedia/blob/main/results/yolov8n-fashionpedia-1.onnx
+Fashionpedia YOLOv8n by louisJLN. Model metadata cites Ultralytics AGPL-3.0. Training and export resources at https://huggingface.co/louisJLN/yolo8-fashionpedia/tree/main and https://github.com/ultralytics/ultralytics/tree/v8.1.47
+Browser runtime ONNX Runtime Web 1.22.0 by Microsoft, MIT. Source at https://github.com/microsoft/onnxruntime/tree/v1.22.0

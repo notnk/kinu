@@ -1,0 +1,21 @@
+<svg viewBox="0 0 540 350" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<pattern id="leaves" width="64" height="80" patternUnits="userSpaceOnUse" patternTransform="rotate(24)">
+<path fill="#dfc9a1" d="M8 42Q-2 16 24 3Q26 26 8 42M9 43Q18 20 41 25Q32 44 9 43M46 80Q30 57 51 43Q60 61 46 80"/></pattern>
+<pattern id="stripe" width="9" height="5" patternUnits="userSpaceOnUse"><path stroke="#edf0e6" stroke-width="3" d="M3 0V5"/></pattern>
+<g id="shirt" stroke="#222b28" stroke-width="1.4" stroke-linejoin="round">
+<path fill="none" stroke="#564334" stroke-width="4" d="M153 32a17 17 0 1 1 24 15q-9 4-9 16v14"/>
+<path fill="#bf9265" d="M30 127Q34 109 168 58Q312 110 306 127L168 91Z"/>
+<path id="body" d="M119 66L40 101Q20 124 0 212L57 236L70 200L61 407H275L266 200L279 236L336 212Q310 115 296 101L216 66Z"/>
+<use href="#body" fill="var(--p)" stroke="none"/>
+<path fill="#000" opacity=".15" d="M70 200L60 136L57 235ZM266 200L281 131L279 235ZM71 392L95 221L89 395ZM238 256L260 403H249ZM119 66H216L168 144Z"/>
+<path d="M114 66L127 55Q168 61 209 55L222 66L168 136Z" fill="#1e2728"/>
+<path d="M127 55L105 75L122 140L151 115L168 136ZM209 55L231 75L214 140L185 115L168 136Z"/>
+<path fill="none" d="M162 131V400M175 131V400M194 165H247V221L221 230L194 221ZM4 202L59 225M277 225L332 202"/>
+<g fill="#f2e7cc"><circle cx="168" cy="159" r="4"/><circle cx="168" cy="217" r="4"/><circle cx="168" cy="275" r="4"/><circle cx="168" cy="333" r="4"/></g>
+</g></defs>
+<rect y="27" width="550" height="6" rx="3" fill="#95795c"/>
+<use href="#shirt" x="190" fill="#92acbf" style="--p:url(#stripe)"/>
+<use href="#shirt" x="105" fill="#e9deca" style="--p:none"/>
+<use href="#shirt" x="10" fill="#203443" style="--p:url(#leaves)"/>
+</svg>
